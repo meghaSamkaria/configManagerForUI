@@ -1,0 +1,23 @@
+<Dashboard>
+<Grid rows="4" columns="4" margin="12" spacing="12"/>
+<Component type="Windrose" qml="components/Windrose.qml" row="0" column="0" rowSpan="2" columnSpan="2">
+<Property name="model" value="dashboardModel"/>
+</Component>
+<Component type="ThrusterForecast" qml="components/ThrusterForecast.qml" row="0" column="2" rowSpan="1" columnSpan="1">
+</Component>
+<Component type="ThrusterForecast" qml="components/ThrusterForecast.qml" row="1" column="2" rowSpan="1" columnSpan="1">
+<Component type="SideStatus" qml="components/SideStatus.qml" row="0" column="3" rowSpan="1" columnSpan="1">
+<Property name="model" value="dashboardModel"/>
+</Component>
+<Component type="DialGauge" qml="components/DialGauge.qml" row="1" column="3" rowSpan="1" columnSpan="1">
+<Property name="model" value="dashboardModel"/>
+</Component>
+</Component>
+<Component type="BarChart" qml="components/BarChart.qml" row="2" column="0" rowSpan="1" columnSpan="2">
+<Property name="maxValue" value="10"/>
+<Property name="model" value="dashboardModel"/>
+</Component>
+<Component type="Heatmap" qml="components/Heatmap.qml" row="2" column="3" rowSpan="1" columnSpan="1">
+<Property name="model" value="dashboardModel"/>
+</Component>
+</Dashboard>
